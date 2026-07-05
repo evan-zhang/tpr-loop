@@ -1,12 +1,12 @@
-# Contributing to TPR Framework
+# Contributing to TPR Loop
 
-Thank you for your interest in contributing to TPR Framework!
+Thank you for your interest in contributing to TPR Loop!
 
 ## How to Contribute
 
 ### Reporting Issues
 
-- Open an issue at [GitHub Issues](https://github.com/evan-zhang/tpr-framework/issues)
+- Open an issue at [GitHub Issues](https://github.com/evan-zhang/tpr-loop/issues)
 - Include: what you expected, what happened, and how to reproduce it
 - For feature requests, describe the use case and why it matters
 
@@ -18,31 +18,24 @@ Thank you for your interest in contributing to TPR Framework!
 4. Ensure changes follow the existing document structure and conventions
 5. Submit a Pull Request
 
-### Document Conventions
+### Development Setup
 
-- **SKILL.md** is the entry point. Keep it concise; details go to `references/`
-- **references/** contains load-on-demand protocol documents
-- **references/templates/** contains project directory templates
-- Each reference document has a single responsibility (stated in the opening `>` block)
-- Version numbers are tracked in `CHANGELOG.md` (not in individual files)
-
-### Design Philosophy
-
-- **Minimal** — Every file should answer one question (stated at the top)
-- **Load on demand** — SKILL.md is always loaded; references/ only when needed
-- **Structured output over attitude** — Prefer "write out the consensus and divergences" over "think like an expert"
-- **YAGNI** — Don't add configuration layers until the current scale demands it
-
-### Commit Messages
-
-Use [Conventional Commits](https://www.conventionalcommits.org/):
-
-```
-feat: add Consensus-Divergence Mapping
-fix: correct Battle state machine transition
-docs: update README installation guide
+```bash
+git clone https://github.com/evan-zhang/tpr-loop.git
+cd tpr-loop
 ```
 
-## Questions?
+No build step required — this is a documentation + script repository.
 
-Open an issue or start a discussion on GitHub.
+### Conventions
+
+- `SKILL.md` is the Agent entry point — keep it loadable in a single read
+- Scripts in `ralph/scripts/` must be `bash` compatible and pass `shellcheck`
+- Reference docs in `ralph/references/` are loaded on demand
+- Update `VERSION` and `CHANGELOG.md` for any release
+
+---
+
+## License
+
+By contributing, you agree that your contributions will be licensed under the MIT License.
